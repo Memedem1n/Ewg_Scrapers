@@ -30,8 +30,8 @@ To run this project, you need:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Ewg_Scraper.git
-cd Ewg_Scraper
+git clone https://github.com/Memedem1n/Ewg_Scrapers.git
+cd Ewg_Scrapers
 ```
 
 ### 2. Create a Virtual Environment
@@ -82,7 +82,7 @@ When scraping is complete, a CSV file with the category name will be created in 
 ## 📁 Project Structure
 
 ```
-Ewg_Scraper/
+Ewg_Scrapers/
 │
 ├── Ready_Scrapers/              # All scraper files
 │   ├── Anti-aging.py           
